@@ -1,0 +1,15 @@
+void moveZeroes(int* nums, int numsSize) {
+    int insert = 0;
+
+    // Move all non-zero values forward.
+    for (int i = 0; i < numsSize; i++) {
+        if (nums[i] != 0) {
+            nums[insert++] = nums[i];
+        }
+    }
+
+    // Fill remaining positions with zeroes.
+    while (insert < numsSize) {
+        nums[insert++] = 0;
+    }
+}
